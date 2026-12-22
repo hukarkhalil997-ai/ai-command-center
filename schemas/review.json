@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "properties": {
+    "approved": {
+      "type": "boolean"
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "approved",
+    "summary"
+  ],
+  "additionalProperties": false
+}

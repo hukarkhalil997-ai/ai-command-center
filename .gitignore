@@ -1,0 +1,8 @@
+private/
+*.sqlite*
+*.log
+settings.local.json
+runtime/
+*.code-workspace
+* – Second Brain/
+**/07 – Übergaben/ACC-*.md

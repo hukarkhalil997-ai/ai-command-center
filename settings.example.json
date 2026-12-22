@@ -1,0 +1,27 @@
+{
+  "port": 47891,
+  "dataPath": "./private",
+  "worktrees": "C:\\Users\\<DEIN-BENUTZER>\\.codex\\worktrees",
+  "node": "C:\\Program Files\\nodejs\\node.exe",
+  "git": "C:\\Program Files\\Git\\cmd\\git.exe",
+  "powerShell": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+  "code": "C:\\Users\\<DEIN-BENUTZER>\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+  "codex": "codex.exe",
+  "claude": "claude.exe",
+  "workspace": "",
+  "github": "Optional: eigenes Repository lokal verifizieren",
+  "strato": "Optional: nur lesender Statusabruf nach eigener SSH-Konfiguration",
+  "project": {
+    "id": "mein-projekt",
+    "name": "Mein Projekt",
+    "path": "C:\\Pfad\\zu\\deinem\\git-projekt",
+    "memory": ""
+  },
+  "lmStudio": {
+    "base": "http://127.0.0.1:1234/v1",
+    "model": "qwen3.5-4b",
+    "cli": "C:\\Users\\<DEIN-BENUTZER>\\.lmstudio\\bin\\lms.exe",
+    "startOnDemand": false
+  },
+  "testProfiles": {}
+}
